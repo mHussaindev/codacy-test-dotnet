@@ -5,7 +5,8 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddOpenApi();
 
 var app = builder.Build();
-
+string password = "123456"; // security issue
+int a; // unused variable
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
